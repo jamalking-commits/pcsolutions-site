@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC Solutions</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #ffffff; color: #333; }
+    header { background: #005AA7; color: white; padding: 1rem; text-align: center; }
+    nav { background: #004080; padding: 0.5rem; text-align: center; }
+    nav a { color: white; margin: 0 1rem; text-decoration: none; font-weight: bold; }
+    section { padding: 2rem; }
+    footer { background: #222; color: white; text-align: center; padding: 1rem; }
+    .logo { max-width: 150px; margin: 0 auto; display: block; }
+    .cta-button { background: #0078D7; color: white; padding: 0.75rem 1.5rem; text-decoration: none; display: inline-block; margin-top: 1rem; border-radius: 5px; }
+    .services ul { list-style: square; padding-left: 1.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="logo.png" alt="PC Solutions Logo" />
+    <h1>PC Solutions</h1>
+    <p>Empowering Youth. Supporting Safety. Driving Change.</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#impact">Impact</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded by a 30-year-old entrepreneur from Houston, PC Solutions is a minority-owned business providing pilot car escort services while offering training and career development for underserved individuals.</p>
+  </section>
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Pilot Car Escort Services</li>
+      <li>Oversized Load Navigation</li>
+      <li>Safety Flagging & Equipment</li>
+      <li>Route Planning & Compliance</li>
+      <li>Driver Training & Certification</li>
+    </ul>
+  </section>
+  <section id="impact">
+    <h2>Grants & Community Impact</h2>
+    <p>With grant support, we aim to train and hire up to 10 new drivers, provide paid certifications, and increase economic opportunity in Houston’s underserved areas. See our business plan and pitch deck for more details.</p>
+    <a class="cta-button" href="mailto:jamalking@pcsolutionshouston.com">Request Our Pitch Deck</a>
+  </section>
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:jamalking@pcsolutionshouston.com">jamalking@pcsolutionshouston.com</a></p>
+    <p>Location: Houston, TX</p>
+  </section>
+  <footer>
+    <p>&copy; 2025 PC Solutions. All rights reserved.</p>
+  </footer>
+</body>
+</html>
